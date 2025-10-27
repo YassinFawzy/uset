@@ -1,0 +1,36 @@
+@use 'variables' as *;
+
+@mixin primary-button {
+    cursor: pointer;
+    outline: none;
+    padding: 1.5% 3%;
+    background: none;
+    border: 1px solid $accent;
+    color: $accent;
+    font-size: 16px;
+    transition: all 300ms ease-in-out;
+
+    &:hover {
+        background: $accent;
+        color: $primary;
+        transition: all 300ms ease-in-out;
+    }
+}
+
+@mixin secondary-button {
+    cursor: pointer;
+    outline: none;
+    padding: 1.5% 3%;
+    border: 1px solid $primary;
+    background: $accent;
+    color: $primary;
+    font-size: 16px;
+    transition: all 300ms ease-in-out;
+
+    &:hover {
+        background: $secondary;
+        border: 1px solid $accent;
+        color: $accent;
+        transition: all 300ms ease-in-out;
+    }
+}

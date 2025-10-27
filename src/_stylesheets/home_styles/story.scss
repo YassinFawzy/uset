@@ -1,0 +1,118 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.story-container {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100vh;
+
+    background: url('../../_assets/story.jpg');
+    background-size: cover;
+
+
+    @media (max-width: $breakpoint-lg) {
+        height: 50vh;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        justify-content: center;
+        height: 70vh;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+        justify-content: space-between;
+        height: 80vh;
+    }
+
+    .top {
+        width: 100%;
+        height: 50%;
+
+        padding-top: 3%;
+        padding-left: 15%;
+
+        @media (max-width: $breakpoint-lg) {
+            height: 20%;
+        }
+
+        div {
+            width: 25%;
+            height: auto;
+
+            background-color: hsla(40, 59%, 86%, 0.7);
+
+            padding: 1%;
+
+            @media (max-width: $breakpoint-lg) {
+                width: 50%;
+            }
+
+            @media (max-width: $breakpoint-sm) {
+                width: 60%;
+            }
+
+            h1 {
+                font-size: clamp(1.8rem, 3.5vw, 4vw);
+                color: $primary;
+
+            }
+
+            h2 {
+                font-size: clamp(1.4rem, 1.75vw, 2.25vw);
+                color: #f1f1f1;
+                text-shadow: #474747 1px 2px 1px;
+            }
+        }
+    }
+
+    .bottom {
+        position: relative;
+
+        width: 100%;
+        height: 50%;
+
+        padding-right: 10%;
+
+        div {
+            position: absolute;
+            right: 15%;
+
+            width: 40%;
+            height: auto;
+
+            background-color: hsla(40, 59%, 86%, 0.7);
+
+
+            padding: 1%;
+
+            @media (max-width: $breakpoint-lg) {
+                width: 70%;
+            }
+
+            p {
+                font-size: clamp(14px, 24px, 30px);
+                color: $primary;
+
+                @media (max-width: $breakpoint-sm) {
+                    font-size: 18px;
+                }
+
+            }
+
+        }
+    }
+
+    button {
+        @include secondary-button;
+
+        position: absolute;
+        right: 15%;
+        bottom: 5%;
+
+        padding: 0.5% 1%;
+    }
+}

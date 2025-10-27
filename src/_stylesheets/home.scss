@@ -1,0 +1,14 @@
+@use './variables' as *;
+@use './mixins' as *;
+
+@use './home_styles/mission' as *;
+@use './home_styles/meet' as *;
+@use './home_styles/story' as *;
+@use './home_styles/products' as *;
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}

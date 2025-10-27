@@ -1,0 +1,94 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.meet-container {
+        display: flex;
+
+        width: 100%;
+        height: 60vh;
+
+        @media (max-width: $breakpoint-sm) {
+            height: 100vh;
+            flex-direction: column;
+            ;
+        }
+
+        .meet-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            width: 50%;
+            padding-right: 15%;
+
+            background: url('../../_assets/founder.jpg');
+            background-size: cover;
+
+            @media (max-width: $breakpoint-lg) {
+                background-position: 60%;
+            }
+
+            @media (max-width: $breakpoint-sm) {
+                width: 100%;
+                height: 100%;
+            }
+
+            p {
+                width: 70%;
+                font-size: clamp(1.8rem, 3vw, 3.5vw);
+                color: white;
+            }
+
+        }
+
+        .meet-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            gap: 3%;
+
+            width: 50%;
+
+            background-color: $primary;
+
+            @media (max-width: $breakpoint-sm) {
+                width: 100%;
+            }
+
+            @media (max-width: $breakpoint-md) {
+                height: 100%;
+            }
+
+            .svg-elm,
+            .button-div,
+            h2,
+            p {
+                width: 50%;
+
+                @media (max-width: $breakpoint-md) {
+                    width: 80%;
+                }
+
+                @media (max-width: $breakpoint-lg) {
+                    width: 80%;
+                }
+            }
+
+            h2 {
+                color: $accent;
+            }
+
+            p {
+                font-size: 16px;
+                line-height: 175%;
+                color: $accent
+            }
+
+            button {
+                @include primary-button;
+            }
+        }
+
+    }

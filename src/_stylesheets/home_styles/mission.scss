@@ -1,0 +1,36 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.mission-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    width: 100%;
+    height: 100vh;
+
+    padding: 5%;
+
+    background: url('../../_assets/our_mission.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    @media (max-width: $breakpoint-lg) {
+        padding-top: 155px;
+        height: 60vh;
+        background-position: 60% center;
+    }
+
+
+    .mission {
+        width: 45%;
+
+        text-shadow: #474747 1px 2px 1px;
+        font-size: clamp(1.8rem, 4.5vw, 5vw);
+        color: $primary;
+
+        @media (max-width: $breakpoint-sm) {
+            width: 60%;
+        }
+    }
+}
