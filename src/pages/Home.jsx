@@ -2,6 +2,7 @@ import SvgElement from '../_assets/svg_element';
 import '../_stylesheets/home.scss';
 import LogoEssence from '../_assets/logo_essence.png';
 import Carousel from '../components/Carousel';
+import { Link } from 'react-router-dom';
 
 export default function Home() {
     return (
@@ -22,12 +23,12 @@ export default function Home() {
                     <h2>The founder of ŪSET</h2>
                     <p>Today, I stand as a woman devoted to truth, freedom, beauty and embodied wisdom. I am not only a healer; I’m also a voice that reminds women everywhere that your womb is not silent. It is your gateway to memory, creativity, and power. It is your compass.</p>
                     <div className="button-div">
-                        <button>Know More</button>
+                        <Link className='btn' to="/know-more">Know More</Link>
                     </div>
                 </div>
             </div>
 
-            <div className="story-container">
+            {/* <div className="story-container">
                 <div className="top">
                     <div>
                         <h1>ŪSET <br /> was born through me</h1>
@@ -56,7 +57,7 @@ export default function Home() {
                 <div className="button-div">
                     <button>Shop Now</button>
                 </div>
-            </div>
+            </div> */}
 
         </div>
     )

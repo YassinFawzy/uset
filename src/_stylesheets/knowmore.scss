@@ -1,0 +1,160 @@
+@use './variables' as *;
+
+.knowmore-container {
+    display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	background-color: $bg-color;
+
+    .back{
+        position: absolute;
+        top: 20px;
+        left: 20px;
+
+        aspect-ratio: 1;
+        width: 50px;
+        height: 50px;
+
+        img{
+            width: 100%;
+            height: 100%;
+        }
+
+        @media (max-width: $breakpoint-md) {
+            width: 25px;
+            height: 25px;   
+        }
+    }
+
+	.meet-container {
+		width: 100%;
+		height: 60vh;
+		display: flex;
+		.text-area {
+			width: 50%;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+            justify-content: center;
+
+            .header {
+                font-size: 56px;
+                font-weight: normal;
+                color: $secondary;
+            }
+
+            .divider {
+                width: 60px;
+                height: 1px;
+                background-color: $primary;
+                margin: 16px 0;
+            }
+
+            .sub-header {
+                width: 70%;
+                font-size: 21px;
+                font-weight: normal;
+                color: $primary;
+                margin-bottom: 24px;
+            }
+
+            .body-text {
+                width: 70%;
+                font-size: 21px;
+                font-weight: normal;
+                color: $primary;
+            }
+		}
+        .hoda-image {
+            width: 50%;
+            height: 100%;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        @media (max-width: $breakpoint-md) {
+            flex-direction: column-reverse;
+            margin-top: 100px;
+            .text-area {
+                width: 100%;
+                padding: 5%;
+                .header {
+                    font-size: 32px;
+                }
+                .sub-header, .body-text {
+                    width: 90%;
+                    font-size: 18px;
+                }
+            }
+            .hoda-image {
+                width: 100%;
+                height: 100%;
+            }   
+        }
+	}
+
+    .calling-container {
+        display: flex;
+        width: 100%;
+        height: 100%;
+        padding: 3%;
+        background-color: $primary;
+        color: white;
+
+        @media (max-width: $breakpoint-md) {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            
+        }
+
+        .left-text{
+            width: 50%;
+            height: 100%;
+            .header{
+                font-size: 56px;
+                font-weight: normal;
+            }
+
+            @media (max-width: $breakpoint-md) {
+                width: 100%;
+                margin-top: 24px;
+                display: flex;
+                justify-content: center;
+                .header{
+                    font-size: 28px;
+                    width: 60%;
+                }
+            }
+        }
+        .right-text{
+            width: 50%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            .body-text{
+                font-size: 18px;
+                font-weight: normal;
+                margin-bottom: 24px;
+            }
+
+            .modalities-list{
+                list-style-type: disc;
+                margin-left: 5%;
+                font-size: 18px;
+                font-weight: normal;
+                margin-bottom: 24px;
+            }
+
+            @media (max-width: $breakpoint-md) {
+                width: 100%;
+                padding: 10%;
+            }
+        }
+    }
+}

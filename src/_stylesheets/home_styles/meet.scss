@@ -86,7 +86,7 @@
                 color: $accent
             }
 
-            button {
+            .btn {
                 @include primary-button;
             }
         }
